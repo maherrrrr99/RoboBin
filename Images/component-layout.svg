@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="990" viewBox="0 0 1800 990">
+<rect width="1800" height="990" fill="#f8fafc"/>
+<text x="45" y="56" fill="#0f172a" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="start">ROBOBIN / TWO-LAYER LAYOUT</text>
+<text x="45" y="100" fill="#334155" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start">RoArm-M2-S included in the build. Front is left in both plans.</text>
+<text x="55" y="163" fill="#233b50" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">1  LOWER ELECTRONICS / COMPONENT DECK</text>
+<text x="940" y="163" fill="#233b50" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">2  UPPER BED / CAB ROOF</text>
+<rect x="55.0" y="200.0" width="293.4" height="366.75" fill="#ece3d0" stroke="#64748b" stroke-width="2"/>
+<rect x="348.4" y="200.0" width="464.54999999999995" height="366.75" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+<text x="71.3" y="183.7" fill="#334155" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start">CAB</text>
+<text x="367.96" y="183.7" fill="#334155" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start">REAR CHASSIS / BED</text>
+<text x="71.3" y="602.6099999999999" fill="#334155" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">180 × 225 mm</text>
+<text x="462.5" y="602.6099999999999" fill="#334155" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">285 × 225 mm</text>
+<rect x="940.0" y="200.0" width="293.4000000000001" height="366.75" fill="#ece3d0" stroke="#64748b" stroke-width="2"/>
+<rect x="1233.4" y="200.0" width="464.5499999999997" height="366.75" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+<text x="956.3" y="183.7" fill="#334155" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start">CAB</text>
+<text x="1252.96" y="183.7" fill="#334155" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start">REAR CHASSIS / BED</text>
+<text x="956.3" y="602.6099999999999" fill="#334155" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">180 × 225 mm</text>
+<text x="1347.5" y="602.6099999999999" fill="#334155" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">285 × 225 mm</text>
+<rect x="438.04999999999995" y="208.15" width="138.54999999999995" height="97.79999999999998" fill="none" stroke="#d97706" stroke-width="2" stroke-dasharray="9 7"/>
+<rect x="671.14" y="273.35" width="136.91999999999996" height="179.29999999999995" fill="none" stroke="#d97706" stroke-width="2" stroke-dasharray="9 7"/>
+<rect x="169.1" y="297.8" width="146.69999999999996" height="146.7" fill="none" stroke="#d97706" stroke-width="2" stroke-dasharray="9 7"/>
+<rect x="568.4499999999999" y="232.6" width="32.60000000000002" height="35.859999999999985" fill="none" stroke="#d97706" stroke-width="2" stroke-dasharray="9 7"/>
+<rect x="682.55" y="229.34" width="17.92999999999995" height="44.01000000000002" fill="none" stroke="#d97706" stroke-width="2" stroke-dasharray="9 7"/>
+<rect x="682.55" y="273.35" width="48.89999999999998" height="32.599999999999966" fill="none" stroke="#d97706" stroke-width="2" stroke-dasharray="9 7"/>
+<rect x="307.65" y="335.28999999999996" width="48.89999999999998" height="91.28000000000003" fill="none" stroke="#d97706" stroke-width="2" stroke-dasharray="9 7"/>
+<rect x="364.7" y="426.57" width="118.99000000000001" height="40.75" fill="none" stroke="#d97706" stroke-width="2" stroke-dasharray="9 7"/>
+<rect x="177.25" y="460.79999999999995" width="96.16999999999996" height="76.61000000000001" fill="none" stroke="#d97706" stroke-width="2" stroke-dasharray="9 7"/>
+<rect x="356.54999999999995" y="335.28999999999996" width="138.55" height="91.28000000000003" fill="#bbf7d0" stroke="#64748b" stroke-width="2"/>
+<text x="425.82499999999993" y="386.92999999999995" fill="#1e293b" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">Pi 4</text>
+<rect x="458.42499999999995" y="224.45" width="97.79999999999995" height="52.160000000000025" fill="#bbf7d0" stroke="#64748b" stroke-width="2"/>
+<text x="507.32499999999993" y="256.53" fill="#1e293b" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">ESP32</text>
+<rect x="601.05" y="229.34" width="81.5" height="44.01000000000002" fill="#bbf7d0" stroke="#64748b" stroke-width="2"/>
+<text x="641.8" y="246.34500000000003" fill="#1e293b" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">5 V</text>
+<text x="641.8" y="269.345" fill="#1e293b" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">BUCK</text>
+<rect x="85.97" y="281.5" width="69.112" height="199.512" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>
+<text x="120.526" y="387.256" fill="#1e293b" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">BATTERY</text>
+<rect x="177.25" y="460.79999999999995" width="96.16999999999996" height="76.61000000000001" fill="#fde68a" stroke="#64748b" stroke-width="2"/>
+<text x="225.33499999999998" y="494.10499999999996" fill="#1e293b" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">LEADS /</text>
+<text x="225.33499999999998" y="517.105" fill="#1e293b" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">FUSE</text>
+<rect x="697.2199999999999" y="322.25" width="81.5" height="81.5" fill="#fecaca" stroke="#64748b" stroke-width="2"/>
+<text x="737.9699999999999" y="369.0" fill="#1e293b" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">L298N 2</text>
+<rect x="188.66" y="330.4" width="81.49999999999997" height="81.5" fill="#fecaca" stroke="#64748b" stroke-width="2"/>
+<text x="229.40999999999997" y="377.15" fill="#1e293b" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">L298N 1</text>
+<rect x="492.655" y="310.025" width="39.120000000000005" height="19.560000000000002" fill="#94a3b8" stroke="#64748b" stroke-width="2"/>
+<rect x="629.5749999999999" y="310.025" width="39.120000000000005" height="19.560000000000002" fill="#94a3b8" stroke="#64748b" stroke-width="2"/>
+<rect x="492.655" y="437.16499999999996" width="39.120000000000005" height="19.560000000000002" fill="#94a3b8" stroke="#64748b" stroke-width="2"/>
+<rect x="629.5749999999999" y="437.16499999999996" width="39.120000000000005" height="19.560000000000002" fill="#94a3b8" stroke="#64748b" stroke-width="2"/>
+<circle cx="531.775" cy="342.625" r="11.4" fill="none" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="531.775" cy="424.125" r="11.4" fill="none" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="629.5749999999999" cy="342.625" r="11.4" fill="none" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="629.5749999999999" cy="424.125" r="11.4" fill="none" stroke="#7c3aed" stroke-width="2"/>
+<text x="527.7" y="382.56" fill="#6d28d9" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">Stand above</text>
+<circle cx="120.19999999999999" cy="217.93" r="11.4" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="120.19999999999999" cy="257.05" r="11.4" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="120.19999999999999" cy="509.7" r="11.4" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="120.19999999999999" cy="548.8199999999999" r="11.4" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="169.1" cy="217.93" r="11.4" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="169.1" cy="257.05" r="11.4" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="169.1" cy="509.7" r="11.4" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="169.1" cy="548.8199999999999" r="11.4" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="715.15" cy="217.93" r="11.4" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="715.15" cy="257.05" r="11.4" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="715.15" cy="509.7" r="11.4" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="715.15" cy="548.8199999999999" r="11.4" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="764.05" cy="217.93" r="11.4" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="764.05" cy="257.05" r="11.4" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="764.05" cy="509.7" r="11.4" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="764.05" cy="548.8199999999999" r="11.4" fill="none" stroke="#2563eb" stroke-width="2"/>
+<rect x="1241.55" y="208.15" width="122.25" height="162.99999999999997" fill="#bfdbfe" stroke="#64748b" stroke-width="2"/>
+<text x="1302.675" y="295.65" fill="#1e293b" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">PLASTIC</text>
+<rect x="1567.55" y="208.15" width="122.25" height="162.99999999999997" fill="#bbf7d0" stroke="#64748b" stroke-width="2"/>
+<text x="1628.675" y="295.65" fill="#1e293b" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">GLASS</text>
+<rect x="1241.55" y="395.6" width="122.25" height="162.9999999999999" fill="#fef08a" stroke="#64748b" stroke-width="2"/>
+<text x="1302.675" y="483.09999999999997" fill="#1e293b" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">PAPER</text>
+<rect x="1567.55" y="395.6" width="122.25" height="162.9999999999999" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+<text x="1628.675" y="483.09999999999997" fill="#1e293b" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">CANS</text>
+<rect x="1374.395" y="306.765" width="182.55999999999995" height="153.21999999999997" fill="#c4b5fd" stroke="#7c3aed" stroke-width="2"/>
+<text x="1465.675" y="378.375" fill="#4c1d95" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">ROARM-M2-S</text>
+<text x="1465.675" y="401.375" fill="#4c1d95" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">ARM STAND</text>
+<rect x="1112.78" y="323.95335" width="108.6232" height="118.8433" fill="#475569" stroke="#64748b" stroke-width="2"/>
+<text x="1167.0916" y="378.375" fill="#ffffff" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">C270</text>
+<text x="1167.0916" y="401.375" fill="#ffffff" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">ON ROOF</text>
+<rect x="957.93" y="346.7" width="2.608000000000061" height="73.34999999999997" fill="#15803d" stroke="#15803d" stroke-width="2"/>
+<text x="954.67" y="281.5" fill="#15803d" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start">HC-SR04</text>
+<text x="954.67" y="304.32" fill="#15803d" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">inside nose</text>
+<text x="55" y="661" fill="#233b50" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start">FRONT CAB MODULE</text>
+<text x="940" y="661" fill="#233b50" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start">REAR CHASSIS / UPPER BED</text>
+<text x="55" y="706" fill="#334155" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start">Battery low in its retaining tray.</text>
+<text x="55" y="741" fill="#334155" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start">Driver 1 beside it, on a removable tray.</text>
+<text x="55" y="776" fill="#334155" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start">Lead / fuse service space toward the cab rear.</text>
+<text x="55" y="811" fill="#334155" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start">HC-SR04 built into the nose; camera on the roof.</text>
+<text x="940" y="706" fill="#334155" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start">Pi near the cab; ESP32 and logic buck along one side.</text>
+<text x="940" y="741" fill="#334155" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start">Driver 2 between the rear motor screw rows.</text>
+<text x="940" y="776" fill="#334155" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start">Four removable bins surround the robotic arm.</text>
+<text x="940" y="811" fill="#334155" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start">The arm stand prints separately and bolts to the chassis.</text>
+<text x="55" y="891" fill="#64748b" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Orange dashes: wiring allowances. Blue circles: motor screw access. Purple: arm mount.</text>
+<text x="55" y="944" fill="#64748b" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Power-module mounting and underside fastener checks are recorded in the design notes and BOM.</text>
+</svg>

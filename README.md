@@ -1,2 +1,48 @@
 # RoboBin
-RoboBin: A smart robot solution aimed to enhance waste management across outdoor and public spaces in Al Dhafra region. Combining intelligent control, computer vision, multi-terrain capabilities RoboBins aims to contribute to making Al Dhafra a clean space for all, 
+
+RoboBin is a robot project for improving waste management in outdoor and public spaces across Al Dhafra, with a scaled prototype intended for the Liwa Festival. The design combines a Nissan Patrol pickup-inspired chassis, a **Waveshare RoArm-M2-S robotic arm** and four removable recycling bins for plastic, glass, paper and cans.
+
+![RoboBin prototype CAD with robotic arm](Images/prototype-with-arm.png)
+
+The robotic arm is included in the build and mounts centrally on a separate printed stand. Computer vision, drive control and sorting software form the next development stages.
+
+## Project files
+
+| Resource | Link |
+| --- | --- |
+| Complete robot assembly with arm | [Assembly STEP](CAD/RoboBin_Assembly.step) |
+| Individual printable parts, including the arm stand | [10 STEP files](CAD/Parts) |
+| Bill of materials and fasteners | [Excel workbook](BOM/RoboBin_BOM.xlsx) / [Markdown BOM](BOM/BOM.md) |
+| Component layout and prototype views | [Images](Images) |
+| Dimensions, interfaces and assembly checks | [Design notes](docs/Design_Review.md) |
+| Development stages | [Prototype plan](docs/Prototype_Plan.md) |
+
+The CAD was developed in **Autodesk Inventor 2026**. STEP files provide neutral solid geometry for review and import. The images show the proposed CAD prototype; the arm and electronics are simplified reference shapes. The original Inventor feature history, STL files and printer jobs are not included in this package.
+
+## Mechanical layout
+
+A longer cab module carries the front motor mounts and bolts to a one-piece rear chassis. The hood/cab shell is a separate one-piece print. The lower layer houses electronics and the battery; the upper pickup bed holds the arm and bins.
+
+![RoboBin two-layer component layout](Images/component-layout.svg)
+
+- **Lower cab:** goBILDA 12 V NiMH battery, first L298N driver and lead/fuse service space. The HC-SR04 is built into the nose, exposing only its two transducers.
+- **Lower rear chassis:** Raspberry Pi 4 provision near the cab, ESP32 and logic buck along one side, and a second L298N driver toward the rear. Slots, side openings and connector allowances provide wire-routing and service space.
+- **Upper bed:** four removable bins arranged around the central RoArm-M2-S and its bolt-on stand.
+- **Cab roof:** Logitech C270 camera provision, connected to the Pi or another USB host.
+
+The motor interface uses four existing L-brackets with a **30 × 24 mm** foot-hole pattern and approximately **60 mm wheels**. The battery case is **122.4 × 42.4 × 43.6 mm**, with a **130 × 50 mm** internal tray footprint. The arm's four M4 standoffs use the measured **60 × 50 mm** pattern.
+
+## Printing
+
+Each printable part fits the nominal **Raise3D E2 dual-extruder envelope of 295 × 240 × 240 mm**. The rear chassis is 285 × 225 × 70 mm; the cab hood is 180 × 225 × 127 mm. Print the motor-driver tray twice, giving **11 printed pieces from 10 part files**. The arm stand prints separately and bolts to the chassis.
+
+Wall and floor thicknesses were reduced where practical while retaining thicker motor lands and structural joints. Brim, supports and selected printer-profile clearances are checked during slicing.
+
+## Build plan
+
+1. Check actual hardware, connector access and the two underside fastener clearances recorded in the design notes.
+2. Fit the arm/Pi power supplies and distribution hardware, then assemble the chassis, arm and bins.
+3. Integrate the camera, sensors and motor control; calibrate pickup and four bin drop poses.
+4. Test sorting, loaded stability, runtime and the intended driving surface before the festival demonstration.
+
+The [design notes](docs/Design_Review.md) contain the specific fit and power checks. The existing wheels and motors are the prototype starting point; terrain upgrades can follow testing.
