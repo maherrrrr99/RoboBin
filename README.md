@@ -1,10 +1,19 @@
 # RoboBin
 
-RoboBin is a robot project for improving waste management in outdoor and public spaces across Al Dhafra, with a scaled prototype intended for the Liwa Festival. The design combines a Nissan Patrol pickup-inspired chassis, a **Waveshare RoArm-M2-S robotic arm** and four removable recycling bins for plastic, glass, paper and cans.
+RoboBin is a robot project for improving waste management in outdoor and public spaces across Al Dhafra, with a scaled prototype intended for the Liwa Festival. The design combines a pickup-style chassis, a **robotic arm** and four removable recycling bins for plastic, glass, paper and cans.
 
 ![RoboBin prototype CAD with robotic arm](Images/prototype-with-arm.png)
 
 The robotic arm is included in the build and mounts centrally on a separate printed stand. Computer vision, drive control and sorting software form the next development stages.
+
+## Fabrication progress
+
+Physical prototyping has started with the chassis prints and initial component placement.
+
+| 3D printing | Initial component placement |
+| --- | --- |
+| <img src="Images/Build/chassis-on-printer.png" alt="White chassis component on the 3D printer bed" width="360"> | <img src="Images/Build/printed-chassis-motor-driver.png" alt="Printed chassis with an L298N motor driver positioned inside" width="360"> |
+| Chassis component on the printer bed. | Printed chassis with an L298N motor driver positioned for an initial layout check. |
 
 ## Project files
 
@@ -17,7 +26,7 @@ The robotic arm is included in the build and mounts centrally on a separate prin
 | Dimensions, interfaces and assembly checks | [Design notes](docs/Design_Review.md) |
 | Development stages | [Prototype plan](docs/Prototype_Plan.md) |
 
-The CAD was developed in **Autodesk Inventor 2026**. STEP files provide neutral solid geometry for review and import. The images show the proposed CAD prototype; the arm and electronics are simplified reference shapes. The original Inventor feature history, STL files and printer jobs are not included in this package.
+The CAD was developed in **Autodesk Inventor 2026**. STEP files provide neutral solid geometry for review and import. The CAD renderings show the proposed prototype, with simplified reference shapes for the arm and electronics; the fabrication photos above show the physical build progress. The original Inventor feature history, STL files and printer jobs are not included in this package.
 
 ## Mechanical layout
 
@@ -27,7 +36,7 @@ A longer cab module carries the front motor mounts and bolts to a one-piece rear
 
 - **Lower cab:** goBILDA 12 V NiMH battery, first L298N driver and lead/fuse service space. The HC-SR04 is built into the nose, exposing only its two transducers.
 - **Lower rear chassis:** Raspberry Pi 4 provision near the cab, ESP32 and logic buck along one side, and a second L298N driver toward the rear. Slots, side openings and connector allowances provide wire-routing and service space.
-- **Upper bed:** four removable bins arranged around the central RoArm-M2-S and its bolt-on stand.
+- **Upper bed:** four removable bins arranged around the central robotic arm and its bolt-on stand.
 - **Cab roof:** Logitech C270 camera provision, connected to the Pi or another USB host.
 
 The motor interface uses four existing L-brackets with a **30 × 24 mm** foot-hole pattern and approximately **60 mm wheels**. The battery case is **122.4 × 42.4 × 43.6 mm**, with a **130 × 50 mm** internal tray footprint. The arm's four M4 standoffs use the measured **60 × 50 mm** pattern.

@@ -24,6 +24,7 @@ The build includes the RoArm-M2-S robotic arm, a separate bolt-on stand and four
 
 ## 3. Fabricate and assemble
 
+- [x] Start physical prototyping with chassis prints and initial motor-driver placement; see the [build photos](../README.md#fabrication-progress).
 - [ ] Select material and layer settings, accounting for outdoor heat, stiffness and actual loads.
 - [ ] Review orientation, supports, short bridges, adhesion margins and tolerances in the E2 slicer profile.
 - [ ] Trial-fit critical nut pockets, screw joints and module mounts before full production.
