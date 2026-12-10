@@ -51,7 +51,10 @@ Wall and floor thicknesses were reduced where practical while retaining thicker 
 
 1. Check actual hardware, connector access and the two underside fastener clearances recorded in the design notes.
 2. Fit the arm/Pi power supplies and distribution hardware, then assemble the chassis, arm and bins.
-3. Integrate the camera, sensors and motor control; calibrate pickup and four bin drop poses.
-4. Test sorting, loaded stability, runtime and the intended driving surface before the festival demonstration.
+3. Set up and calibrate the camera, estimate litter position and distance from its origin on a measured test plane, and convert target coordinates into the robotic arm's frame.
+4. Develop the stopping mechanism: slow the approach, stop at a reachable pickup position, and confirm the chassis is stationary before arm movement. Include obstacle, communication-loss and emergency-stop responses.
+5. Develop low-speed navigation using camera-based target alignment and front ultrasonic obstacle monitoring, then connect searching, approach and stopping into one sequence.
+6. Calibrate pickup and four bin drop poses, integrate waste sorting, and return the arm to its travel pose before driving again.
+7. Test distance estimates, stopping accuracy, obstacle response, sorting, loaded stability, runtime and the intended driving surface before the festival demonstration.
 
-The [design notes](docs/Design_Review.md) contain the specific fit and power checks. The existing wheels and motors are the prototype starting point; terrain upgrades can follow testing.
+The [detailed prototype plan](docs/Prototype_Plan.md) covers camera calibration, distance estimation, stopping, navigation and integration. The [design notes](docs/Design_Review.md) contain the specific fit and power checks. The existing wheels and motors are the prototype starting point; terrain upgrades can follow testing.
