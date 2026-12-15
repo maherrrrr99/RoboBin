@@ -2,6 +2,10 @@
 
 The build includes a robotic arm, a separate bolt-on stand and four removable recycling bins. The checklist tracks mechanical assembly, electrical integration, camera-based litter positioning, stopping, navigation and sorting.
 
+## Working-core checkpoint
+
+The [Milestone 3 evidence page](Milestone_3_Working_Core.md) documents the scaled-down physical prototype, two outside-team wave-to-stop trials and recorded feedback. Camera angle and movement speed were adjusted following those trials. The final body and collection capacity are later design work. Planned bin labels were explained to participants. A screen to improve bin identity and communicate status is under consideration; see the [proposed bilingual display concept](../Images/Concepts/README.md).
+
 ## 1. Close the mechanical review
 
 - [x] Develop the pickup-style cab, bolted cab/rear interface and two-layer chassis.
@@ -71,6 +75,8 @@ The RGB camera supplies images; metric distance is estimated from calibration an
 - [ ] Test the intended surface and operating conditions with a controlled prototype.
 - [ ] Upgrade wheels, motors or chassis interfaces if terrain testing requires it.
 - [ ] Assess dust protection, cooling and public demonstration operation.
+- [ ] Improve recognizable bin identity and fit the planned waste-category labels.
+- [ ] Evaluate the suggested onboard screen for status and disposal instructions, including user testing before choosing hardware.
 - [ ] Record validated settings, assembly photos and results in this repository.
 
 Navigation, autonomous sorting and all-terrain operation remain development goals. They are not demonstrated capabilities of the CAD package.

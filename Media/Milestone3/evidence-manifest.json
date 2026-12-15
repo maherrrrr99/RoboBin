@@ -1,0 +1,76 @@
+{
+  "review_date": "2026-12-15",
+  "track": "Environment",
+  "files": [
+    {
+      "id": "M3-V1",
+      "file": "robotic-arm-pick-and-place.mp4",
+      "original_filename": "WhatsApp Video 2026-12-15 at 7.39.52 PM (1).mp4",
+      "title": "Robotic-arm pickup and deposit",
+      "description": "Physical robot test: the gripper collects a lightweight item from the floor, lifts it, rotates toward the collection box and releases it. Control method is not visible in the clip.",
+      "duration_seconds": 40.0397222222,
+      "width": 848,
+      "height": 478,
+      "bytes": 10754942,
+      "sha256": "71e08d5f4f6361f940caff158d9b52f52aee9b8e9e3e622e80f560380897cdb6"
+    },
+    {
+      "id": "M3-V2",
+      "file": "person-interaction-a.mp4",
+      "original_filename": "WhatsApp Video 2026-12-15 at 7.39.52 PM (2).mp4",
+      "title": "Person–robot collection interaction A",
+      "description": "Scaled physical prototype in a staged public-use trial. The team confirms an outside-team tester in darker clothing, approaching sideways, personally tested wave-to-stop and deposited an item.",
+      "duration_seconds": 14.3233333333,
+      "width": 832,
+      "height": 464,
+      "bytes": 3011094,
+      "sha256": "0438f63d4bcd9c30f5820cd1f372e4f0e73c2ce7397327924003acbdf08ee607"
+    },
+    {
+      "id": "M3-V3",
+      "file": "person-interaction-b.mp4",
+      "original_filename": "WhatsApp Video 2026-12-15 at 7.39.51 PM.mp4",
+      "title": "Person–robot collection interaction B",
+      "description": "Scaled physical prototype in a staged public-use trial. The team confirms an outside-team tester in lighter clothing, facing the robot, personally tested wave-to-stop and deposited an item.",
+      "duration_seconds": 16.9583333333,
+      "width": 832,
+      "height": 464,
+      "bytes": 2928153,
+      "sha256": "79f5770fbf148080c7d4b915d694cded98b3e3b8a4d52fa6cb92ec0578ac2158"
+    },
+    {
+      "id": "M3-V4",
+      "file": "camera-litter-detection.mp4",
+      "original_filename": "WhatsApp Video 2026-12-15 at 7.39.52 PM.mp4",
+      "title": "Camera litter-detection display",
+      "description": "Screen recording: a presented snack wrapper receives a Chocolate bar label; a chip packet receives a Chip bag label. Bounding boxes and confidence scores appear within a marked region.",
+      "duration_seconds": 8.4026666667,
+      "width": 1920,
+      "height": 1080,
+      "bytes": 15659202,
+      "sha256": "b8e51627259d278369677d797e811d24cce3021c15892c4292401cea6714027a"
+    },
+    {
+      "id": "M3-V5",
+      "file": "gesture-stop-countdown.mp4",
+      "original_filename": "WhatsApp Video 2026-12-15 at 4.18.31 PM.mp4",
+      "title": "Camera gesture-stop and countdown display",
+      "description": "Camera/pose display: person detection and body landmarks are visible; a raised hand is followed by a red STOP countdown, then the display returns to MOVING. This clip shows software state, not a measured hardware emergency-stop test.",
+      "duration_seconds": 16.375,
+      "width": 464,
+      "height": 832,
+      "bytes": 3428001,
+      "sha256": "18084af9c6f6511f5d4ed692d8afed23380861c39bff26d54ed2044c325e5cfd"
+    },
+    {
+      "id": "M3-D1",
+      "file": "../../Dashboard/RoboBin-Control_updated.html",
+      "original_filename": "RoboBin-Control_updated.html",
+      "title": "RoboBin operations dashboard simulation",
+      "description": "Standalone browser simulation of park routing, robot and spare-pack charge, solar generation, operator battery swaps and bin fill levels. No live robot telemetry or control connection is implemented.",
+      "bytes": 375952,
+      "sha256": "55be4c6d870fda299d6c535ad760459b9293a4670185abaab753178966661738"
+    }
+  ],
+  "external_testers": "Two outside-team participants confirmed by the team; see docs/Milestone_3_Working_Core.md for tasks, feedback and changes."
+}

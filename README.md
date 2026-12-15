@@ -4,7 +4,19 @@ RoboBin is a robot project for improving waste management in outdoor and public 
 
 ![RoboBin prototype CAD with robotic arm](Images/prototype-with-arm.png)
 
-The robotic arm is included in the build and mounts centrally on a separate printed stand. Computer vision, drive control and sorting software form the next development stages.
+The robotic arm is included in the build. The current working core is an **intentionally scaled-down prototype before the final design**, with a physical pickup-and-deposit trial, two outside-team wave-to-stop/collection interactions, camera litter detection and a gesture-stop display. The CAD layout below describes the intended complete build; the filmed demonstration uses an open chassis and temporary collection box.
+
+## Milestone 3: Working core
+
+[Open the working-core evidence and tester record](docs/Milestone_3_Working_Core.md).
+
+- [Robotic-arm pickup and deposit video](Media/Milestone3/robotic-arm-pick-and-place.mp4)
+- [Two collection-interaction recordings and camera demonstrations](Media/Milestone3/README.md)
+- [Interactive operations dashboard — simulation](Dashboard/README.md)
+
+The two outside-team trials used the scaled physical prototype in a simulated public-use scenario. Tester feedback led to camera-angle and movement-speed adjustments. Planned labelled bins were explained; clearer bin identity and an onboard display are being considered for the next design. The separate dashboard models routing, battery swaps, solar charging and bin levels; it is not live robot telemetry.
+
+[Submission-ready English text](docs/Milestone_3_Submission.md) · [Proposed bilingual screen concept](Images/Concepts/README.md)
 
 ## Fabrication progress
 
