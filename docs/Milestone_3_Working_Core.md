@@ -68,5 +68,3 @@ Shared feedback and actions below were reported by the team; individual comments
 - **Dashboard:** the route, solar station and manual pack swaps are an operating simulation, not proof of physical charging, autonomous docking or on-site navigation.
 
 Browser checks confirmed time-slider updates, Play/Pause and solar-assumption recalculation. At noon, changing the panel input from 60 W to 120 W changed modeled output accordingly; it was then restored. These checks are separate from the two human trials. Original HTML and videos are preserved unchanged; the screenshot uses a presentation copy with clearer headings and the same simulation code. [Image sources and capture notes](../Images/Milestone3/README.md).
-
-**Submission:** use this evidence-page link in the programme form. The supplied deadline is **15 December 2026, 23:59 UAE time (UTC+4)**. A team member must save the form; publishing this page does not submit it. Commits use the connected project owner's team-member account, `maherrrrr99`.
