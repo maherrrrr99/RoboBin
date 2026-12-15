@@ -1,4 +1,10 @@
-# RoboBin operations dashboard — simulation
+# RoboBin operations dashboard — Al Dhafra Park simulation
+
+![Al Dhafra Park dashboard with proposed lake route, charging station and modeled status panels](../Images/Milestone3/dashboard-al-dhafra-park.jpg)
+
+**Al Dhafra Park operating scenario, shown at 12:00 simulated time.** Route, battery, solar and bin values are modeled. [Full dashboard image](../Images/Milestone3/dashboard-full-page.jpg).
+
+[Download the clearer submission view](https://github.com/maherrrrr99/RoboBin/raw/refs/heads/main/Dashboard/RoboBin_Submission_View.html), save it and open it in a browser. It has a prominent park title and larger section headings, with the original simulation script, map and default assumptions unchanged.
 
 [Download the supplied HTML file](https://github.com/maherrrrr99/RoboBin/raw/refs/heads/main/Dashboard/RoboBin-Control_updated.html), save it locally, and open it in a browser. Viewing the file on GitHub displays its source; it does not launch the dashboard.
 

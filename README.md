@@ -10,6 +10,10 @@ The robotic arm is included in the build. The current working core is an **inten
 
 [Open the working-core evidence and tester record](docs/Milestone_3_Working_Core.md).
 
+![Al Dhafra Park operations dashboard with the proposed robot route — simulation](Images/Milestone3/dashboard-al-dhafra-park.jpg)
+
+**Al Dhafra Park dashboard:** proposed route, charging point, battery status and bin levels. All values are simulated. The [evidence page](docs/Milestone_3_Working_Core.md) also includes six captioned video stills, two external tester records and the changes made from feedback.
+
 - [Robotic-arm pickup and deposit video](Media/Milestone3/robotic-arm-pick-and-place.mp4)
 - [Two collection-interaction recordings and camera demonstrations](Media/Milestone3/README.md)
 - [Interactive operations dashboard — simulation](Dashboard/README.md)
