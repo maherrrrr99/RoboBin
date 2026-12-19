@@ -6,7 +6,9 @@ exec 9>"$HOME/robobin/launch.lock"
 flock -n 9 || exit 1
 sleep 8
 source ../.venv/bin/activate
-python -u run.py run 9>&- &
+args=()
+if [ "${ROBOBIN_WAVE:-0}" = 1 ]; then args+=(--wave); fi
+python -u run.py run "${args[@]}" 9>&- &
 robot=$!
 until curl --max-time 2 -fs http://127.0.0.1:8765/state >/dev/null; do
  kill -0 "$robot" 2>/dev/null || exit 1

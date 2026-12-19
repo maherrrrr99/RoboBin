@@ -3,8 +3,8 @@
 <p align="center">
   <strong><a href="https://raw.githubusercontent.com/maherrrrr99/RoboBin/main/Media/Final/RoboBin.mp4">▶ Watch the subtitled demo · 2 min 20 s</a></strong> &nbsp; · &nbsp;
   <a href="docs/Final_Submission.md">Final submission</a> &nbsp; · &nbsp;
-  <a href="Software/">Try the screen</a> &nbsp; · &nbsp;
-  <a href="Dashboard/">Explore the park</a>
+  <a href="codes/">Try the screen</a> &nbsp; · &nbsp;
+  <a href="codes/Dashboard/">Explore the park</a>
 </p>
 
 **A visitor can wave to stop a passing bin. What about the wrapper already on the ground?** RoboBin brings both jobs onto one locally built, pickup-shaped platform. Visitors can deposit waste into four colour-coded bins. A robotic arm gives the same vehicle a way to collect small items from the ground.
@@ -19,7 +19,7 @@ At a festival in Liwa or on a walk around Al Dhafra Park, the nearest recycling 
 | Demo time | What to look for | Evidence |
 | --- | --- | --- |
 | 0:00 | The pickup body, four rims and Arabic and English display | [Photo gallery](Images/Final/) |
-| 0:15 | Green for moving, amber for keep clear and red for stopped | [Display code](Software/RoboBin_Screen/) |
+| 0:15 | Green for moving, amber for keep clear and red for stopped | [Display code](codes/RoboBin_Screen/) |
 | 0:39 | The bilingual warning and the raised-hand countdown | [Gesture recording](Media/Milestone3/gesture-stop-countdown.mp4) |
 | 0:59 | Two visitors try different approaches | [Tester record](docs/Milestone_3_Working_Core.md) |
 | 1:25 | Camera labels on presented packaging | [Detection recording](Media/Milestone3/camera-litter-detection.mp4) |
@@ -51,8 +51,8 @@ The team adjusted the camera angle and driving speed after the trials. Both visi
 
 ## Try it without hardware
 
-1. **[Download the screen preview](https://raw.githubusercontent.com/maherrrrr99/RoboBin/main/Software/Display-Preview.html)** and open the saved HTML file. Press the right arrow to move from red to green. Choose **Request stop** and watch it return to red. Enable sound and advance to amber to hear the warning.
-2. **[Open the park simulation](Dashboard/)** and follow the download instructions. Change the battery capacity or driving speed, then compare the timing of the next station visit.
+1. **[Download the screen preview](https://raw.githubusercontent.com/maherrrrr99/RoboBin/main/codes/Display-Preview.html)** and open the saved HTML file. Press the right arrow to move from red to green. Choose **Request stop** and watch it return to red. Enable sound and advance to amber to hear the warning.
+2. **[Open the park simulation](codes/Dashboard/)** and follow the download instructions. Change the battery capacity or driving speed, then compare the timing of the next station visit.
 3. **[Inspect the hardware](CAD/)** in a STEP viewer. Compare the original layout with the [printed parts](Images/Build/) and [current photographs](Images/Final/).
 
 ![Al Dhafra Park route, charging point and fill levels in the simulated operations dashboard](Images/Milestone3/dashboard-al-dhafra-park.jpg)
@@ -84,7 +84,7 @@ Further investment would fund local training data, technicians and outdoor trial
 
 | Resource | Files |
 | --- | --- |
-| Software | [Controller, display and setup notes](Software/) · [Required external components](Software/README.md#code-on-the-prototype) |
+| Software | [Controller, display and setup notes](codes/) · [Hardware and setup](codes/README.md#code-on-the-prototype) |
 | Mechanical design | [Assembly STEP](CAD/RoboBin_Assembly.step) · [Individual STEP parts](CAD/Parts/) · [Component layout](Images/component-layout.svg) |
 | Procurement | [Editable bill of materials](BOM/RoboBin_BOM.xlsx) · [Fasteners and fit checks](BOM/BOM.md) |
 | Engineering notes | [Design review](docs/Design_Review.md) · [Prototype plan](docs/Prototype_Plan.md) |

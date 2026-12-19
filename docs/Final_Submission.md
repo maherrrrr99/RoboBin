@@ -2,7 +2,7 @@
 
 **Tatweer Hackathon Edition 2 · Track 1, Environment · 19 December 2026**
 
-[Public repository](https://github.com/maherrrrr99/RoboBin) · [Working MVP with English subtitles](https://raw.githubusercontent.com/maherrrrr99/RoboBin/main/Media/Final/RoboBin.mp4) · [Photos](../Images/Final/) · [Source](../Software/) · [Designs](../CAD/)
+[Public repository](https://github.com/maherrrrr99/RoboBin) · [Working MVP with English subtitles](https://raw.githubusercontent.com/maherrrrr99/RoboBin/main/Media/Final/RoboBin.mp4) · [Photos](../Images/Final/) · [Source](../codes/) · [Designs](../CAD/)
 
 ## Project text
 
@@ -20,7 +20,7 @@ A simulated Al Dhafra Park dashboard shows how operators could track location, b
 
 | Criterion | Points | Where to look |
 | --- | ---: | --- |
-| Working MVP | 30 | [Narrated video](../Media/Final/RoboBin.mp4), [screen preview](../Software/), [assembly](../CAD/RoboBin_Assembly.step) and [photo record](../Images/Final/) |
+| Working MVP | 30 | [Narrated video](../Media/Final/RoboBin.mp4), [screen preview](../codes/), [assembly](../CAD/RoboBin_Assembly.step) and [photo record](../Images/Final/) |
 | Problem and fit | 20 | [Al Dhafra context and users](Pilot.md#the-route-between-bins) |
 | Evidence from real users | 20 | [Two outside-team tests](Milestone_3_Working_Core.md) and [changes since Milestone 3](../README.md#changes-since-milestone-3) |
 | Novelty | 15 | [Existing projects and the design differences](Pilot.md#what-already-exists) |
@@ -28,7 +28,7 @@ A simulated Al Dhafra Park dashboard shows how operators could track location, b
 
 ## AI tools and contributions
 
-- **Ultralytics YOLO and PyTorch** support packaging detection in the controller. OpenCV handles camera frames and overlays. The gesture recording shows pose landmarks and a countdown. Its underlying model is outside the supplied code.
+- **Ultralytics YOLO and PyTorch** support packaging detection in the controller. OpenCV handles camera frames and overlays. The gesture recording shows pose landmarks and a countdown. The updated [wave detection code](../codes/RoboBin_Screen/wave_stop.py) uses MediaPipe Hand Landmarker in a separate implementation.
 - **ChatGPT and OpenAI Codex** assisted with design iterations, software and display prototyping, presentation and repository writing, evidence organisation, and video editing and subtitles.
 - **ElevenLabs** supplied the recorded keep-clear voice prompt. The demo retains the original walkthrough narration.
 

@@ -11,6 +11,7 @@ parser.add_argument('--arm',default='/dev/ttyUSB0')
 parser.add_argument('--cam',type=int,default=0)
 parser.add_argument('--bottle-only',action='store_true')
 parser.add_argument('--arm-only',action='store_true',help='stationary run, Arduino disconnected')
+parser.add_argument('--wave',action='store_true',help='detect a wave in the litter camera feed')
 a=parser.parse_args()
 data=json.loads(arm.FILE.read_text())
 for name in ['home','pickup','bin']:arm.check(data[name])
@@ -27,7 +28,7 @@ previous=None
 def command(go=False):
     global previous
     if uno is None:
-        dashboard.update('HOLD')
+        if a.mode!='preview':dashboard.update('HOLD')
         return 'HOLD'
     uno.reset_input_buffer()
     pending=dashboard.pause.is_set()
@@ -37,7 +38,9 @@ def command(go=False):
     if status!=previous:
         print('Wheels',status,flush=True)
         previous=status
-    allowed=['BUTTON','DRIVE' if go else 'HOLD']
+    if status=='DISABLED':
+        raise RuntimeError('Uno wheels disabled for bench testing')
+    allowed=['BUTTON','BLOCKED','DRIVE' if go else 'HOLD']
     if status not in allowed: raise RuntimeError('UNO did not confirm command: '+repr(status))
     if pending and status!='BUTTON':raise RuntimeError('Pause not acknowledged')
     dashboard.update(status)
@@ -120,6 +123,11 @@ def main():
     model=YOLO(str(root/'festival_best.pt'))
     classes=[i for i,n in model.names.items() if n=='Plastic Bottle'] if a.bottle_only else None
     if classes==[]:raise RuntimeError('Bottle label missing')
+    hands=None
+    if a.wave:
+        from wave_stop import HandCamera
+        hands=HandCamera()
+    wave_until=0
     print(model.names)
     cap=cv2.VideoCapture(a.cam,cv2.CAP_V4L2)
     cap.set(cv2.CAP_PROP_BUFFERSIZE,1)
@@ -131,13 +139,15 @@ def main():
         return k in (27,ord('t'),ord('T'),ord('q')) or cv2.getWindowProperty(title,cv2.WND_PROP_VISIBLE)<1
     def motion(home):
         wheels.stop()
-        if wheels.status=='BUTTON':return False
+        if wheels.status in ('BUTTON','BLOCKED'):return False
         dashboard.phase='arm'
         time.sleep(.5)
         original=arm.send
         def guarded(s,c):
             if dashboard.shutdown.is_set():raise RuntimeError('Operator exit')
             if wheels.fault:raise wheels.fault
+            if wheels.status in ('BUTTON','BLOCKED') or dashboard.pause.is_set():
+                raise RuntimeError('Stop input during arm motion')
             if stopkey(cv2.waitKey(2)&255):
                 raise RuntimeError('Stop requested during arm motion')
             original(s,c)
@@ -162,7 +172,7 @@ def main():
     latched=False
     last_frame=0
     last_check=0
-    if a.mode=='run':dashboard.start()
+    if a.mode=='run' or a.wave:dashboard.start()
     wheels=Wheels()
     try:
         while True:
@@ -171,6 +181,10 @@ def main():
             started=clock()
             ok,f=cap.read()
             if not ok:raise RuntimeError('Camera unavailable')
+            if hands and hands.detect(f,clock()):
+                wave_until=clock()+(10 if a.mode=="preview" else 2)
+                print('Wave detected',flush=True)
+                if uno:dashboard.pause.set()
             h,w=f.shape[:2]
             r=model.predict(f,imgsz=320,device='cpu',classes=classes,conf=.55,verbose=False)[0]
             boxes=r.boxes.data.tolist()
@@ -187,6 +201,11 @@ def main():
             else:clear=0
             if clear>=5:latched=False
             status='PREVIEW' if link is None else 'S start (moves home)'
+            if hands and a.mode=='preview':
+                if dashboard.pause.is_set():
+                    dashboard.pause.clear()
+                    wave_until=clock()+10
+                dashboard.update('BUTTON' if clock()<wave_until else 'DRIVE')
             if active:
                 if targets and not latched and not confirming:
                     dashboard.phase="confirm"
@@ -206,7 +225,7 @@ def main():
                     raise RuntimeError('Camera too slow. Stopping.')
                 status='Confirming target' if confirming else wheels.drive()
                 if latched:status+=' | pickup locked'
-                if len(targets)==1 and not latched and wheels.status!='BUTTON':
+                if len(targets)==1 and not latched and wheels.status not in ('BUTTON','BLOCKED'):
                     x,y,i=targets[0]
                     if not hits or i!=anchor[2] or (x-anchor[0])**2+(y-anchor[1])**2>625:
                         anchor=(x,y,i)
@@ -215,6 +234,8 @@ def main():
                     hits+=1
                 else:hits=0
             cv2.putText(f,f'{status} | T quit | hits {hits}',(5,25),0,.58,(0,255,255),2)
+            if clock()<wave_until:
+                cv2.putText(f,'Stop preview' if a.mode=='preview' else 'Wave detected',(5,55),0,.65,(0,220,255),2)
             cv2.imshow(title,f)
             key=cv2.waitKey(10)&255
             if stopkey(key):break
@@ -238,6 +259,7 @@ def main():
     finally:
         wheels.close()
         cap.release()
+        if hands:hands.close()
         cv2.destroyAllWindows()
 if __name__=='__main__':
     try:main()

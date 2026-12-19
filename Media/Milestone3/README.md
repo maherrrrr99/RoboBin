@@ -12,4 +12,4 @@ These videos show the scaled-down working-core prototype before the final design
 
 Open a video link, or download the MP4 to play it locally if the GitHub page does not provide playback. The two participant trials simulate a public-use scenario with a physical prototype. The trials took place indoors.
 
-The [HTML dashboard](../../Dashboard/README.md) is a separate operations simulation. The [working-core page](../../docs/Milestone_3_Working_Core.md) records the two outside-team testers, shared feedback, camera/speed adjustments, planned bin labels and a display concept under consideration.
+The [HTML dashboard](../../codes/Dashboard/README.md) is a separate operations simulation. The [working-core page](../../docs/Milestone_3_Working_Core.md) records the two outside-team testers, shared feedback, camera/speed adjustments, planned bin labels and a display concept under consideration.

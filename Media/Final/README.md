@@ -16,4 +16,4 @@ The 2 minute 19.5 second film combines a narrated walkthrough of the latest buil
 | 1:56 | Four materials and button |
 | 2:14 | Proposed park trial |
 
-The [earlier recordings](../Milestone3/) retain the original timing. The countdown excerpt in the edited film is shortened. The [park simulation](../../Dashboard/) is separate from the physical tests.
+The [earlier recordings](../Milestone3/) retain the original timing. The countdown excerpt in the edited film is shortened. The [park simulation](../../codes/Dashboard/) is separate from the physical tests.

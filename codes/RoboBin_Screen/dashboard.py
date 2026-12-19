@@ -20,7 +20,7 @@ def snapshot():
     if time.monotonic()-stamp>.65:
         return 'offline'
     if phase=='arm':return 'keep-clear'
-    if status=='BUTTON':return 'stopped'
+    if status in ('BUTTON','BLOCKED'):return 'stopped'
     if status=='DRIVE':return 'moving'
     return 'keep-clear' if phase=='confirm' else 'stopped'
 

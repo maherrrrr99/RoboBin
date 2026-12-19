@@ -12,4 +12,4 @@
 
 <img src="screen.jpg" alt="Mounted screen with bilingual status and material icons" width="480">
 
-[Try the screen preview](../../Software/)
+[Try the screen preview](../../codes/)

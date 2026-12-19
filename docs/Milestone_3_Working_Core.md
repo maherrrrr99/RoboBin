@@ -15,7 +15,7 @@ RoboBin brings a mobile collection point closer to people and uses a robotic arm
 
 **How it relates to the project:** the dashboard explores a possible public-park operating scenario. Route, robot position, battery, solar and bin values are **simulated**, not live robot measurements. The physical trials below took place indoors; they are not an Al Dhafra deployment. Map scale comes from the supplied image, not GPS tracking.
 
-[Open the full-size dashboard image](../Images/Milestone3/dashboard-al-dhafra-park.jpg) · [Full dashboard with charts and assumptions](../Images/Milestone3/dashboard-full-page.jpg) · [Download/open the interactive dashboard](../Dashboard/README.md)
+[Open the full-size dashboard image](../Images/Milestone3/dashboard-al-dhafra-park.jpg) · [Full dashboard with charts and assumptions](../Images/Milestone3/dashboard-full-page.jpg) · [Download/open the interactive dashboard](../codes/Dashboard/README.md)
 
 ## See the physical working core
 

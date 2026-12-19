@@ -4,7 +4,7 @@ These are browser captures of the supplied dashboard and original video frames, 
 
 | Image | Source and capture |
 | --- | --- |
-| [Al Dhafra Park dashboard overview](dashboard-al-dhafra-park.jpg) | The [submission view](../../Dashboard/RoboBin_Submission_View.html), paused at 12:00 with default assumptions. The title and map heading explicitly identify Al Dhafra Park; simulated data is labelled. |
+| [Al Dhafra Park dashboard overview](dashboard-al-dhafra-park.jpg) | The [submission view](../../codes/Dashboard/RoboBin_Submission_View.html), paused at 12:00 with default assumptions. The title and map heading explicitly identify Al Dhafra Park; simulated data is labelled. |
 | [Full dashboard](dashboard-full-page.jpg) | Same state, including solar chart, activity log, pack-swap explanation and editable assumptions. |
 | [Working-core video stills](working-core-video-stills.jpg) | Six original video frames, arranged in a captioned gallery. Sources and timestamps are listed below. |
 
