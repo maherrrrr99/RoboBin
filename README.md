@@ -57,11 +57,28 @@ The team adjusted the camera angle and driving speed after the trials. Both visi
 
 ![Al Dhafra Park route, charging point and fill levels in the simulated operations dashboard](Images/Milestone3/dashboard-al-dhafra-park.jpg)
 
-## What makes this approach different?
+## Novelty and existing solutions
 
-RoboBin tackles litter at two moments. A visitor can use the bin before an item reaches the ground. The same platform can carry a gripper for items already left behind. The design combines a wave or button, bilingual feedback, four matching bin colours and replaceable printed parts. The proposed operator view connects that visitor experience to collection routes, battery swaps and bin servicing.
+[The Ruwais Park 2 recycling station](https://aldhannah.ae/-/media/alruwais/newsletters/ruwais-newsletter-9th-dec-2021.ashx#page=3) gives residents a fixed place to recycle. [Cornell Tech’s TrashBots](https://news.cornell.edu/stories/2023/08/trashbots-help-brooklynites-clean-connect) brought mobile bins into a public plaza. [Cal Poly’s rover](https://digitalcommons.calpoly.edu/eesp/712/) explored camera-guided litter collection with a gripper. RoboBin’s contribution is how it combines these functions for Liwa.
 
-[Compare existing projects and read the pilot plan](docs/Pilot.md) · [AI tools and contributions](docs/Final_Submission.md#ai-tools-and-contributions)
+- **Two jobs on one route.** Visitors can hand off waste before it becomes litter. The same vehicle carries an arm for items already on the ground. Separate tests show AI packaging recognition and arm movement.
+- **A locally built pickup.** The team designed, printed and assembled the prototype locally using commercial components. Its shape draws on Liwa’s off-road culture. The removable bed, bins and separate arm mount allow changes without rebuilding the entire chassis.
+- **Two ways to request a stop.** A button gives visitors another option if a wave is missed. Arabic and English words, material icons and matching rim colours give several ways to identify a bin.
+- **One view for the operator.** The simulated dashboard connects vehicle location, charging, battery swaps and bin levels. A supervisor could use this information to schedule service trips and identify routes that need another unit.
+
+## Impact for Al Dhafra
+
+The intended benefits are cleaner recreation areas for families, easier recycling for visitors and fewer repetitive collection rounds for crews in the heat. A park authority could compare litter counts, correct deposits, staff time outdoors and cost per kilogram on the same route with and without RoboBin. The comparison must include supervision and maintenance time to establish whether the project actually saves labour.
+
+A park pilot could also let residents see locally developed robotics in everyday use. If the design proves effective, Al Dhafra workshops could train technicians, make replacement parts and eventually supply equipment and expertise to other regions.
+
+## Sustainability and scaling
+
+Start with one supervised paved route. Replace worn printed parts individually, measure electricity use and validate the proposed solar charging and battery-swap schedule against real shifts. A local maintenance budget must cover batteries, repairs, staff and transport.
+
+Further investment would fund local training data, technicians and outdoor trials across glare, dust and changing light. Test navigation, pickup reliability, stopping and four-bin routing before adding more vehicles. Round-the-clock coverage is a longer-term goal that depends on proven uptime, charging capacity and staffing.
+
+[Existing projects, example costs and pilot measurements](docs/Pilot.md) · [AI tools and contributions](docs/Final_Submission.md#ai-tools-and-contributions)
 
 ## Inside the build
 

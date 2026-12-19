@@ -6,13 +6,15 @@
 
 ## Project text
 
-In Al Dhafra’s parks and at busy events in Liwa, visitors may have to leave their route to find a recycling point. Cleaning crews still need to collect litter left between bins. RoboBin brings a recycling point to visitors and gives crews a way to pick up light litter on the same trip.
+At the Liwa Festival and in Al Dhafra’s parks, visitors may have to leave their route to find a recycling bin. Cleaning crews then spend time walking the same paths to collect litter, sometimes during the hottest hours.
 
-The team designed and built a scaled prototype locally. Its pickup shape reflects Liwa’s off-road culture. Visitors can wave or press a button to request a stop. A bilingual screen shows when to wait, keep clear or use the bins. Four colours match plastic, glass, paper and cans to removable containers. The demo also shows the camera identifying packaging and the robotic arm lifting an item into a collection box in separate tests.
+RoboBin combines two jobs on one vehicle. It brings a recycling point to visitors and uses a robotic arm to pick up litter already on the ground. The team designed and built the scaled prototype locally, taking inspiration from Liwa’s pickup trucks. Fixed recycling stations, mobile bins and litter-collection robots already exist. RoboBin brings these ideas together with bilingual guidance and four removable bins on a repairable, 3D-printed chassis.
 
-Two people outside the team tried wave-to-stop and deposited items indoors on the earlier build. One faced the robot wearing lighter clothing. The other approached sideways in darker clothing. They were keen to interact but wanted a clearer way to recognise it as a bin. The team changed the camera angle and driving speed, then added a screen and matching bin colours. The next test will check whether first-time visitors can choose the right bin unaided.
+Visitors can wave or press a button to request a stop. An Arabic and English display shows when to wait, keep clear or use the bins. Icons and matching rim colours guide visitors to plastic, glass, paper or cans. Separate tests show AI identifying packaging and the arm lifting a lightweight item into a collection box.
 
-An interactive simulation of Al Dhafra Park shows a proposed route, bin levels, solar charging and battery swaps. A supervised pilot would compare litter counts on the same route with and without RoboBin, track staff time outdoors and check sorting accuracy. The goal is cleaner recreation areas and fewer repetitive collection trips during hot hours. Outdoor performance and savings still need field testing.
+Two people outside the team tried wave-to-stop indoors and deposited items. One faced the robot in lighter clothing. The other approached sideways in darker clothing. Their feedback led the team to adjust the camera angle and driving speed. They wanted RoboBin to be easier to recognise as a bin, so the team added the screen and colour cues.
+
+A simulated Al Dhafra Park dashboard shows how operators could track location, bin levels, solar charging and battery swaps. A supervised pilot would compare litter counts, sorting accuracy, costs and staff time outdoors with and without RoboBin. If trials show cleaner paths and less work in the heat, local workshops could maintain more units and supply other communities. Round-the-clock service would require reliable navigation, charging and field testing.
 
 ## Evidence by judging criterion
 
@@ -30,6 +32,6 @@ An interactive simulation of Al Dhafra Park shows a proposed route, bin levels, 
 - **ChatGPT and OpenAI Codex** assisted with design iterations, software and display prototyping, presentation and repository writing, evidence organisation, and video editing and subtitles.
 - **ElevenLabs** supplied the recorded keep-clear voice prompt. The demo retains the original walkthrough narration.
 
-The team built the physical prototype, ran the trials and supplied the photos, footage and controller package. The testers were two external participants. Al Dhafra Park is a proposed pilot location. No local partnership or bonus credit is claimed.
+The team built the physical prototype, ran the trials and supplied the photos, footage and controller package. The testers were two external participants. Al Dhafra Park is a proposed pilot location. The team has no local partnership for this submission.
 
 [Return to the project](../README.md)
