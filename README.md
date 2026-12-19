@@ -2,6 +2,7 @@
 
 <p align="center">
   <strong><a href="https://raw.githubusercontent.com/maherrrrr99/RoboBin/main/Media/Final/RoboBin.mp4">▶ Watch the subtitled demo · 2 min 20 s</a></strong> &nbsp; · &nbsp;
+  <a href="https://raw.githubusercontent.com/maherrrrr99/RoboBin/main/Media/Final/RoboBin-Pitch.pptx">Download the pitch deck (PowerPoint)</a> &nbsp; &middot; &nbsp;
   <a href="docs/Final_Submission.md">Final submission</a> &nbsp; · &nbsp;
   <a href="codes/">Try the screen</a> &nbsp; · &nbsp;
   <a href="codes/Dashboard/">Explore the park</a>
