@@ -1,0 +1,131 @@
+1
+00:00:00,320 --> 00:00:02,000
+This is RoboBin,
+
+2
+00:00:02,000 --> 00:00:06,000
+a solution aiming to enhance
+Al Dhafra’s waste management.
+
+3
+00:00:07,500 --> 00:00:11,100
+The design is based on
+an off-road pickup truck,
+
+4
+00:00:11,100 --> 00:00:14,700
+representing Al Dhafra’s off-roading
+and desert culture.
+
+5
+00:00:15,100 --> 00:00:18,800
+We have a screen that shows
+the robot’s current status,
+
+6
+00:00:19,000 --> 00:00:21,100
+whether it’s moving,
+
+7
+00:00:21,450 --> 00:00:24,200
+or whether someone is standing near the robot,
+
+8
+00:00:24,200 --> 00:00:26,850
+warning them to keep clear
+and maintain a safe distance,
+
+9
+00:00:27,100 --> 00:00:31,600
+or if the robot is stopped
+and in use.
+
+10
+00:00:32,650 --> 00:00:36,050
+The robot can sense if someone
+is standing in front of it
+
+11
+00:00:36,050 --> 00:00:38,600
+using these ultrasonic sensors.
+
+12
+00:00:39,700 --> 00:00:41,450
+[In Arabic] Please keep clear.
+
+13
+00:00:41,450 --> 00:00:43,400
+Please keep clear.
+
+14
+00:00:44,450 --> 00:00:47,960
+We have a camera that serves two purposes.
+
+15
+00:00:48,150 --> 00:00:51,500
+The first is to detect
+a waving gesture
+
+16
+00:00:51,500 --> 00:00:54,250
+that will stop the robot
+
+17
+00:00:54,250 --> 00:00:56,600
+and allow the user
+to interact with it
+
+18
+00:00:56,600 --> 00:00:58,800
+and dispose of their rubbish.
+
+19
+00:01:24,720 --> 00:01:27,000
+The second feature of this camera
+
+20
+00:01:27,000 --> 00:01:30,050
+is to identify any waste on the ground,
+
+21
+00:01:30,250 --> 00:01:32,250
+categorise it
+
+22
+00:01:32,250 --> 00:01:34,700
+and send information
+to the robotic arm,
+
+23
+00:01:34,700 --> 00:01:37,100
+which will pick up the trash
+
+24
+00:01:37,100 --> 00:01:39,850
+and put it in the right bin.
+
+25
+00:01:56,550 --> 00:02:01,100
+The bins are divided into
+four different recycling categories.
+
+26
+00:02:01,250 --> 00:02:03,400
+First, blue for plastic,
+
+27
+00:02:03,450 --> 00:02:05,000
+green for glass,
+
+28
+00:02:05,100 --> 00:02:07,000
+yellow for paper,
+
+29
+00:02:07,050 --> 00:02:08,750
+and black for cans.
+
+30
+00:02:09,000 --> 00:02:13,050
+Additionally, the robot can be stopped
+using this button.

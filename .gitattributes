@@ -1,0 +1,6 @@
+Software/RoboBin_Screen/*.sh text eol=lf
+Software/RoboBin_Screen/robobin text eol=lf
+Software/*.py text eol=lf
+Software/RoboBin_Screen/*.py text eol=lf
+Software/**/*.html -text
+Software/*.html -text

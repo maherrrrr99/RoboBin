@@ -25,7 +25,7 @@ RoboBin brings a mobile collection point closer to people and uses a robotic arm
 
 | Demonstration | What works / what is visible | Original video |
 | --- | --- | --- |
-| Robotic arm | Grasp, lift, transfer and release of a lightweight item into the temporary box. | [Watch pickup and deposit · 40 s](../Media/Milestone3/robotic-arm-pick-and-place.mp4) |
+| Robotic arm | Grasp, lift, transfer and release of a lightweight item into the temporary box. | [Arm moving · 40 s](../Media/Milestone3/robotic-arm-pick-and-place.mp4) |
 | Tester 1 | Lighter clothing, face-on approach, hand signal and item deposit; wave-to-stop task confirmed by the team. | [Watch tester 1 · 17 s](../Media/Milestone3/person-interaction-b.mp4) |
 | Tester 2 | Darker clothing, sideways approach, hand signal and item deposit; wave-to-stop task confirmed by the team. | [Watch tester 2 · 14 s](../Media/Milestone3/person-interaction-a.mp4) |
 | Camera recognition | Item labels, bounding boxes and confidence scores for a chocolate-bar wrapper and chip bag. | [Watch recognition · 8 s](../Media/Milestone3/camera-litter-detection.mp4) |
@@ -63,7 +63,7 @@ Shared feedback and actions below were reported by the team; individual comments
 
 ## Evidence limits and next checks
 
-- **Physical prototype:** the recordings show arm transfer to one box and collection interactions. Autonomous sorting into four bins is not demonstrated.
+- **Physical prototype:** the recordings show arm transfer to one box and collection interactions. Four-bin sorting accuracy remains unmeasured.
 - **Vision and stopping:** confidence scores are not an accuracy test. Camera-to-litter distance accuracy, stopping distance/latency and hardware emergency-stop behavior still need measured tests.
 - **Dashboard:** the route, solar station and manual pack swaps are an operating simulation, not proof of physical charging, autonomous docking or on-site navigation.
 

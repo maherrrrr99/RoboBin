@@ -1,0 +1,16 @@
+#!/bin/bash
+set -eu
+url=http://127.0.0.1:8765
+case "${1:-status}" in
+ status) curl -fsS --max-time 3 "$url/state"; echo; exit;;
+ start) path=start;;
+ pause) path=pause;;
+ stop) path=exit;;
+ *) echo "Use robobin status, start, pause or stop"; exit 1;;
+esac
+if curl -fsS --max-time 3 -o /dev/null -X POST -H "Origin: $url" -H "X-RoboBin: $path" "$url/$path"; then
+ echo "$1 requested"
+else
+ echo 'Request failed. Check robobin status and ~/robobin/startup.log'
+ exit 1
+fi

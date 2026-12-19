@@ -12,8 +12,8 @@ These are browser captures of the supplied dashboard and original video frames, 
 
 | Frame | Original recording | Time |
 | --- | --- | --- |
-| Arm sequence | [Robotic arm](../../Media/Milestone3/robotic-arm-pick-and-place.mp4) | 00:25 |
-| Arm after deposit | [Robotic arm](../../Media/Milestone3/robotic-arm-pick-and-place.mp4) | 00:39.5 |
+| Arm sequence | [Arm moving](../../Media/Milestone3/robotic-arm-pick-and-place.mp4) | 00:25 |
+| Arm after deposit | [Arm moving](../../Media/Milestone3/robotic-arm-pick-and-place.mp4) | 00:39.5 |
 | Face-on tester | [Participant B](../../Media/Milestone3/person-interaction-b.mp4) | 00:05 |
 | Sideways tester | [Participant A](../../Media/Milestone3/person-interaction-a.mp4) | 00:02 |
 | Litter recognition | [Camera detection](../../Media/Milestone3/camera-litter-detection.mp4) | 00:06 |

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 326" width="1200" height="326" role="img" aria-label="RoboBin. Mobile recycling for Al Dhafra. Tatweer Hackathon, Environment.">
+<defs><clipPath id="edge"><rect width="1200" height="326" rx="24"/></clipPath></defs>
+<g clip-path="url(#edge)">
+<path fill="#f6f3ec" d="M0 0h1200v326H0z"/>
+<circle cx="1005" cy="139" r="88" fill="#f6b843"/>
+<path d="M475 326Q720 160 928 219T1200 166V326" fill="#eddfc2"/>
+<path d="M580 326Q790 282 942 220T1200 203V326" fill="#dcc18d"/>
+<path d="M0 306Q260 277 546 287T943 273Q1110 248 1200 273V326H0" fill="#041f63"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#041f63">
+<text x="56" y="60" font-size="18" font-weight="700" letter-spacing="2.4">TATWEER HACKATHON   /   ENVIRONMENT</text>
+<text x="49" y="178" font-size="122" font-weight="900" letter-spacing="-6">RoboBin</text>
+<g transform="translate(545 99) scale(.78)" fill="#179050"><path d="M37 8h20c5 0 8 2 11 7l10 17 9-5-6 24-25-7 9-5-10-18H43l-8 14-16-9L29 9zM89 55l9 16c3 5 2 9-1 14l-9 15H66v-18h17l5-9-8-14zM58 83v17H28c-6 0-9-3-12-8L6 74l-9 5 7-25 24 8-9 5 11 16zM14 45l9-16 16 9-9 16z"/></g>
+<text x="56" y="239" font-size="35">Mobile recycling for Al Dhafra</text>
+</g>
+<g stroke="#041f63" stroke-linejoin="round" stroke-linecap="round">
+<path d="M826 182L785 83L891 42L944 82" fill="none" stroke-width="18"/>
+<path d="M942 81l-4 23 10 7m-6-30 23 6 3 12" stroke-width="8" fill="none"/>
+<g fill="#f6f3ec" stroke-width="7"><circle cx="785" cy="83" r="10"/><circle cx="891" cy="42" r="10"/>
+<path d="M704 184h225v-58h82l32 51 63 10 8 49H704z"/>
+<path fill="#9cdfef" d="M951 144h49l21 34h-70z"/>
+<path d="M930 185v43M1087 205h22"/>
+<circle cx="775" cy="238" r="31"/><circle cx="1044" cy="238" r="31"/></g>
+<g stroke-width="20"><path d="M775 238h.1M1044 238h.1"/></g>
+<path d="M721 144h37v39h-37z" fill="#1675ec"/><path d="M773 144h37v39h-37z" fill="#4dc373"/><path d="M825 144h37v39h-37z" fill="#ffd229"/><path d="M877 144h37v39h-37z" fill="#465571"/>
+</g></g></svg>
